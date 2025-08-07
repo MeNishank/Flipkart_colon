@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flipkart Clone - Animated</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- 🔝 Navbar -->
+  <header class="navbar">
+    <div class="navbar-top">
+      <div class="logo">Flipkart Colon</div>
+
+      <input type="text" placeholder="Search for products, brands and more" class="search-box" />
+
+      <button class="toggle-btn" id="toggleTheme">🌙</button>
+
+      <div class="hamburger" id="hamburger">☰</div>
+    </div>
+
+    <!-- Navigation Links -->
+    <nav class="nav-links" id="navLinks">
+      <a href="../login/login.html">Login</a>
+      <a href="./become a seller/seller.html">Become a Seller</a>
+      <a href="../more/more.html">More</a>
+      <a href="../cart/cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <!-- 🧭 Filter Buttons -->
+  <section class="filter-buttons">
+    <button data-category="all">All</button>
+    <button data-category="mobiles">Mobiles</button>
+    <button data-category="electronics">Electronics</button>
+    <button data-category="fashion">Fashion</button>
+    <button data-category="home">Home</button>
+    <button data-category="appliances">Appliances</button>
+    <button data-category="toys">Toys</button>
+  </section>
+
+  <!-- 🛍 Products -->
+  <section class="products">
+    <h2>🔥 Trending Products</h2>
+    <div class="product-grid">
+      <div class="product-card" data-category="mobiles">
+        <img src="./images/phone.avif" alt="Smartphone" />
+        <p>Smartphone</p>
+        <span>₹10,999</span>
+      </div>
+      <div class="product-card" data-category="electronics">
+        <img src="./images/headphone.jpeg" alt="Headphones" />
+        <p>Headphones</p>
+        <span>₹2,499</span>
+      </div>
+      <div class="product-card" data-category="fashion">
+        <img src="./images/sneekers.jpeg" alt="Sneakers" />
+        <p>Sneakers</p>
+        <span>₹1,799</span>
+      </div>
+      <div class="product-card" data-category="appliances">
+        <img src="./images/micro.jpeg" alt="Microwave" />
+        <p>Microwave Oven</p>
+        <span>₹5,499</span>
+      </div>
+      <div class="product-card" data-category="home">
+        <img src="./images/sofa.jpg" alt="Sofa" />
+        <p>Sofa Set</p>
+        <span>₹9,999</span>
+      </div>
+      <div class="product-card" data-category="toys">
+        <img src="./images/teddy.jpeg" alt="Teddy Bear" />
+        <p>Teddy Bear</p>
+        <span>₹499</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 👣 Footer -->
+  <footer>
+    <p>© 2025 Flipkart Clone | Educational Use Only</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

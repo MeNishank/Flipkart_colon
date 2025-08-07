@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background-color: #f1f3f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  display: flex;
+  width: 800px;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.login-left {
+  background-color: #2874f0;
+  color: white;
+  padding: 40px 30px;
+  width: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-left h1 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.login-left p {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.login-left img {
+  width: 100%;
+  margin-top: 30px;
+}
+
+.login-right {
+  padding: 40px 30px;
+  width: 60%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.input-box {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.login-btn, .otp-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.login-btn {
+  background-color: #fb641b;
+  color: white;
+  margin-bottom: 15px;
+}
+
+.login-btn:hover {
+  background-color: #e35a13;
+}
+
+.otp-btn {
+  background-color: white;
+  color: #2874f0;
+  border: 1px solid #2874f0;
+}
+
+.otp-btn:hover {
+  background-color: #f0f7ff;
+}
+
+.or-separator {
+  text-align: center;
+  margin: 15px 0;
+  color: #aaa;
+}
+
+.create-account {
+  text-align: center;
+  margin-top: 25px;
+  font-size: 14px;
+}
+
+.create-account a {
+  color: #2874f0;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.info-text {
+  font-size: 12px;
+  color: #878787;
+  margin-bottom: 20px;
+}
